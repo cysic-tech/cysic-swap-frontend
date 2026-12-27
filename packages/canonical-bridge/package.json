@@ -33,7 +33,7 @@
   },
   "dependencies": {
     "@bnb-chain/canonical-bridge-widget": "0.5.15",
-    "axios": "~1.6.8",
+    "axios": "~1.22.0",
     "polished": "^4.2.2"
   },
   "devDependencies": {
